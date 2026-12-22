@@ -1,0 +1,54 @@
+launchCnt:i=140
+acceptedEulaVersionBeforeLogin:i=14
+
+dx12{
+  previous_run_failed:b=no
+}
+
+video{
+  fpsLimit:i=144
+  mode:t="fullscreen"
+}
+
+graphics{
+  effectsShadows:b=no
+  giQuality:t="minimum"
+  skiesQuality:t="low"
+  scopeImageQuality:i=0
+  gamma_correction:r=1.5
+  preset:t="custom"
+  aoQuality:t="low"
+  texquality:t="low"
+  fftWaterQuality:t="low"
+  groundDisplacementQuality:i=0
+  groundDeformations:t="off"
+  dropletsOnScreen:b=no
+}
+
+sound{
+  output_device{
+    name:t="Hodetelefoner (2- SteelSeries Arctis Nova 5)"
+    id:i=0
+    rate:i=48000
+  }
+
+  record_device{
+    name:t="Hodetelefonmikrofon (2- SteelSeries Arctis Nova 5)"
+    id:i=0
+    rate:i=48000
+  }
+
+  volume{
+    MASTER:r=0.5
+    ambient:r=0.4
+    effects:r=0.35
+    interface:r=0.3
+    music:r=0
+    voices:r=0
+    weapon:r=0.2
+  }
+}
+
+logging{
+  lastTimeFeaturedShown:i=1786710367
+}
